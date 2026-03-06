@@ -4,7 +4,7 @@ import { httpClientError } from '@/shared/services/http/types'
 
 const baseURL = import.meta.env.DEV
   ? '/'
-  : import.meta.env.VITE_API_BASE_URL ?? 'https://portalservicos.usp.br'
+  : import.meta.env.VITE_API_BASE_URL ?? '/'
 
 const extractErrorMessage = (status: number, payload: unknown) => {
   if (typeof payload === 'object' && payload !== null) {

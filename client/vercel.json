@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/proxy/:path*",
+      "destination": "https://portalservicos.usp.br/proxy/:path*"
+    },
+    {
+      "source": "/jupiterweb/:path*",
+      "destination": "https://portalservicos.usp.br/jupiterweb/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
